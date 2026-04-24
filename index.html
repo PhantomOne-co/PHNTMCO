@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PHNTM CO</title>
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#000;
+color:white;
+}
+
+/* NAV */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+border-bottom:1px solid #111;
+position:sticky;
+top:0;
+background:black;
+z-index:1000;
+}
+
+.logo-nav{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo-nav img{
+width:35px;
+}
+
+.menu a{
+margin:0 10px;
+text-decoration:none;
+color:white;
+font-size:14px;
+}
+
+.menu a:hover{
+color:#aaa;
+}
+
+/* HERO */
+.hero{
+display:flex;
+justify-content:center;
+align-items:center;
+height:90vh;
+border-bottom:1px solid #111;
+}
+
+.hero-img{
+max-width:90%;
+height:auto;
+object-fit:contain;
+}
+
+/* PRODUCTOS */
+.productos{
+padding:60px 20px;
+text-align:center;
+}
+
+.productos h2{
+margin-bottom:30px;
+letter-spacing:3px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+width:85%;
+margin:auto;
+}
+
+.card{
+border:1px solid #222;
+border-radius:10px;
+padding:15px;
+background:#0a0a0a;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+border-color:#444;
+}
+
+.card img{
+width:100%;
+border-radius:8px;
+}
+
+.card h3{
+margin:10px 0 5px;
+font-size:16px;
+}
+
+.card p{
+color:#aaa;
+font-size:14px;
+}
+
+/* FOOTER */
+footer{
+border-top:1px solid #111;
+padding:20px;
+text-align:center;
+color:#777;
+margin-top:50px;
+}
+
+footer a{
+color:white;
+text-decoration:none;
+}
+
+footer a:hover{
+color:#aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+<div class="logo-nav">
+<img src="logo.jpeg" alt="logo">
+<span>PHNTM CO</span>
+</div>
+
+<div class="menu">
+<a href="#inicio">INICIO</a>
+<a href="#productos">PRODUCTOS</a>
+<a href="https://instagram.com/TU_USUARIO" target="_blank">INSTAGRAM</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section id="inicio" class="hero">
+<img src="hero.jpeg" alt="PHNTM CO" class="hero-img">
+</section>
+
+<!-- PRODUCTOS -->
+<section id="productos" class="productos">
+
+<h2>PRODUCTOS</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="hoodie1.jpeg" alt="hoodie">
+<h3>Hoodie Black</h3>
+<p>$350 MXN</p>
+</div>
+
+<div class="card">
+<img src="hoodie2.jpeg" alt="hoodie">
+<h3>Hoodie Grey</h3>
+<p>$350 MXN</p>
+</div>
+
+<div class="card">
+<img src="hoodie3.jpeg" alt="hoodie">
+<h3>Hoodie White</h3>
+<p>$350 MXN</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>PHNTM CO © 2026</p>
+
+<p>
+Instagram:
+<a href="https://instagram.com/TU_USUARIO" target="_blank">
+@TU_USUARIO
+</a>
+</p>
+
+</footer>
+
+</body>
+</html>
